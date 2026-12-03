@@ -1,6 +1,4 @@
-Task 3: Five questions, five charts
-
-CSEN1095 Data Engineering, W26
+Task 3: Data Engineering 2026
 
 Name: Rawan Khedr
 
